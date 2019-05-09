@@ -3,5 +3,5 @@ In 2016, Stanford University received a grant from the Sloan Foundation to build
 
 If you decide to use these materials, please include an acknowledgement. Suggested language is below:
 
-**Acknowledgement**
+**Acknowledgement**:
 **The administrative materials for this [academic] data center were made possible by a generous grant from the Sloan Foundation. They were developed by the Stanford Center for Population Health Sciences and the Stanford School of Law.**
